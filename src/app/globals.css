@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  /* Light mode */
+  --background: #f8f9fa;
+  --surface: #f3f4f5;
+  --surface-container: #edeeef;
+  --surface-container-high: #e7e8e9;
+  --surface-container-highest: #e1e3e4;
+  --surface-container-low: #f3f4f5;
+  --surface-container-lowest: #ffffff;
+  --surface-variant: #e1e3e4;
+  --on-background: #191c1d;
+  --on-surface: #191c1d;
+  --on-surface-variant: #424654;
+  --primary: #0040a1;
+  --primary-container: #0056d2;
+  --primary-dim: #003380;
+  --on-primary: #ffffff;
+  --secondary: #4a5d8e;
+  --tertiary: #822800;
+  --outline: #737785;
+  --outline-variant: #c3c6d6;
+  --error: #ba1a1a;
+  --surface-bright: #f8f9fa;
+}
+
+.dark {
+  --background: #0e0e0f;
+  --surface: #0e0e0f;
+  --surface-container: #1a191b;
+  --surface-container-high: #201f21;
+  --surface-container-highest: #262627;
+  --surface-container-low: #131314;
+  --surface-container-lowest: #000000;
+  --surface-variant: #262627;
+  --on-background: #ffffff;
+  --on-surface: #ffffff;
+  --on-surface-variant: #adaaab;
+  --primary: #aaffdc;
+  --primary-container: #00fdc1;
+  --primary-dim: #00edb4;
+  --on-primary: #00654b;
+  --secondary: #ff7350;
+  --tertiary: #a68cff;
+  --outline: #767576;
+  --outline-variant: #484849;
+  --error: #ff716c;
+  --surface-bright: #2c2c2d;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--background);
+  color: var(--on-surface);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+}
+
+/* ======== OBSIDIAN LENS DESIGN SYSTEM ======== */
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(26, 25, 27, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.dark .glass {
+  background: rgba(26, 25, 27, 0.6);
+}
+
+.light .glass,
+:not(.dark) .glass {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+/* Card surfaces - No borders, tonal layering only */
+.surface-card {
+  background: var(--surface-container);
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.surface-card:hover {
+  background: var(--surface-container-high);
+}
+
+.surface-card-elevated {
+  background: var(--surface-container-high);
+  border-radius: 0.75rem;
+  box-shadow: 0 12px 32px -4px rgba(255, 255, 255, 0.04);
+}
+
+/* Ambient radiance shadows (not drop shadows) */
+.ambient-shadow {
+  box-shadow: 0 12px 32px -4px rgba(255, 255, 255, 0.04);
+}
+
+.dark .ambient-shadow {
+  box-shadow: 0 12px 32px -4px rgba(255, 255, 255, 0.04);
+}
+
+:not(.dark) .ambient-shadow {
+  box-shadow: 0 12px 32px -4px rgba(25, 28, 29, 0.06);
+}
+
+/* Primary gradient (neon-gas glow) */
+.gradient-primary {
+  background: linear-gradient(135deg, var(--primary), var(--primary-container));
+}
+
+/* Interactive glow on hover */
+.glow-hover {
+  transition: box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.dark .glow-hover:hover {
+  box-shadow: 0 0 20px rgba(0, 237, 180, 0.15);
+}
+
+:not(.dark) .glow-hover:hover {
+  box-shadow: 0 0 20px rgba(0, 86, 210, 0.1);
+}
+
+/* Winner card glow */
+.winner-glow {
+  box-shadow: 0 0 40px rgba(0, 253, 193, 0.2), 0 0 80px rgba(0, 253, 193, 0.1);
+  animation: pulseGlow 3s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 40px rgba(0, 253, 193, 0.2), 0 0 80px rgba(0, 253, 193, 0.1); }
+  50% { box-shadow: 0 0 60px rgba(0, 253, 193, 0.3), 0 0 100px rgba(0, 253, 193, 0.15); }
+}
+
+/* Pulse indicator for real-time data */
+.pulse-indicator {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Ghost border - felt, not seen */
+.ghost-border {
+  border: 1px solid rgba(72, 72, 73, 0.15);
+}
+
+/* Typography scale */
+.display-lg {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.headline-md {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.title-sm {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.body-md {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+}
+
+.label-sm {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Party color cards */
+.party-card-dmk { background: rgba(255, 165, 0, 0.12); }
+.party-card-aiadmk { background: rgba(144, 238, 144, 0.12); }
+.party-card-ntk { background: rgba(135, 206, 235, 0.12); }
+.party-card-tvk { background: rgba(255, 255, 224, 0.12); }
+.party-card-nota { background: rgba(255, 255, 255, 0.08); }
+
+.dark .party-card-dmk { background: rgba(255, 165, 0, 0.1); }
+.dark .party-card-aiadmk { background: rgba(144, 238, 144, 0.1); }
+.dark .party-card-ntk { background: rgba(135, 206, 235, 0.1); }
+.dark .party-card-tvk { background: rgba(255, 255, 224, 0.1); }
+.dark .party-card-nota { background: rgba(255, 255, 255, 0.06); }
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--outline-variant);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--outline);
+}
+
+/* Custom input styling */
+input, select, textarea {
+  background: var(--surface-container-lowest);
+  color: var(--on-surface);
+  border: none;
+  border-radius: 0.75rem;
+  padding: 0.75rem 1rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.875rem;
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  background: var(--surface-container-lowest);
+  box-shadow: 0 0 0 2px var(--primary);
+}
+
+/* Selection */
+::selection {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .display-lg {
+    font-size: 2rem;
+  }
+  .headline-md {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .display-lg {
+    font-size: 1.75rem;
+  }
+  .headline-md {
+    font-size: 1.125rem;
+  }
+}

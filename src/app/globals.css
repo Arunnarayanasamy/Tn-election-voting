@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -15,18 +15,18 @@
   --on-surface: #1a1a1a;
   --on-surface-variant: #5f5f5f;
   
-  /* Primary Red (#e40e0e) */
-  --primary: #e40e0e;
-  --primary-container: #ffdad5;
-  --primary-dim: #c00000;
+  /* Primary Blue (#1173d4) */
+  --primary: #1173d4;
+  --primary-container: #d2e4f9;
+  --primary-dim: #0e5ba8;
   --on-primary: #ffffff;
-  --on-primary-container: #410001;
+  --on-primary-container: #052140;
   
-  --secondary: #b3261e;
-  --tertiary: #7d5260;
+  --secondary: #1e5cb3;
+  --tertiary: #52667d;
   
-  --outline: #79747e;
-  --outline-variant: #cac4d0;
+  --outline: #747e87;
+  --outline-variant: #c4cdd4;
   --error: #b3261e;
   --surface-bright: #fdfdfd;
 }
@@ -45,17 +45,17 @@
   --on-surface: #e3e3e3;
   --on-surface-variant: #a0a0a0;
   
-  --primary: #ffb4a9;
-  --primary-container: #930002;
-  --primary-dim: #ff897a;
-  --on-primary: #690001;
-  --on-primary-container: #ffdad5;
+  --primary: #63a9f0;
+  --primary-container: #004b93;
+  --primary-dim: #328de8;
+  --on-primary: #002c5c;
+  --on-primary-container: #d2e4f9;
   
-  --secondary: #f2b8b5;
-  --tertiary: #efb8c8;
+  --secondary: #a9ccf2;
+  --tertiary: #b8c8ef;
   
-  --outline: #938f99;
-  --outline-variant: #49454f;
+  --outline: #8f9599;
+  --outline-variant: #454b4f;
   --error: #f2b8b5;
   --surface-bright: #242424;
 }
@@ -80,17 +80,17 @@ body {
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Roboto', system-ui, sans-serif;
+  font-family: 'Inter', system-ui, sans-serif;
   font-weight: 700;
 }
 
 /* ======== STITCH UI DESIGN SYSTEM ======== */
 
-/* Card surfaces - Round Four (4px) with subtle borders */
+/* Card surfaces - Round Eight (8px) with subtle borders */
 .surface-card {
   background: var(--surface);
   border: 1px solid var(--surface-variant);
-  border-radius: 4px;
+  border-radius: 8px;
   transition: all 0.2s ease;
 }
 

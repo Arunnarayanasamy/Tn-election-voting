@@ -245,7 +245,7 @@ export default function HomePage() {
     <div className="min-h-screen" style={{ background: 'var(--background)' }}>
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 sm:px-6 py-8">
+      <main className="w-full px-4 sm:px-8 py-8">
         {/* Title */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}

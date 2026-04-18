@@ -30,7 +30,7 @@ export default function DeleteVoteModal({ isOpen, onConfirm, onCancel }: DeleteV
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="w-full max-w-sm rounded p-6 text-center"
+            className="w-full max-w-sm rounded-lg p-6 text-center"
             style={{ background: 'var(--surface-container-high)' }}
           >
             <div

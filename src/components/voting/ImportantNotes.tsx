@@ -38,7 +38,7 @@ export default function ImportantNotes() {
             <motion.div
               key={note.titleKey}
               variants={fadeInUp}
-              className="rounded-xl p-4"
+              className="rounded p-4"
               style={{ background: 'var(--surface-container)' }}
             >
               <div className="flex items-start gap-3">

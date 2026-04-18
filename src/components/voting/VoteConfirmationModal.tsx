@@ -49,7 +49,7 @@ export default function VoteConfirmationModal({ isOpen, onClose, isSecondVote }:
             initial="hidden"
             animate="visible"
             exit="exit"
-            className="w-full max-w-md rounded-2xl p-6 sm:p-8 text-center"
+            className="w-full max-w-md rounded p-6 sm:p-8 text-center"
             style={{ background: 'var(--surface-container-high)' }}
             onClick={(e) => e.stopPropagation()}
           >

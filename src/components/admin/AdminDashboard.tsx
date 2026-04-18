@@ -99,7 +99,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
           variants={fadeIn}
           initial="hidden"
           animate="visible"
-          className="flex items-center justify-between rounded-2xl p-5 mb-6"
+          className="flex items-center justify-between rounded p-5 mb-6"
           style={{ background: 'var(--surface-container)' }}
         >
           <div>
@@ -112,7 +112,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
           </div>
           <button
             onClick={() => setShowGlobalAnalytics(!showGlobalAnalytics)}
-            className="p-3 rounded-xl transition-all hover:scale-105"
+            className="p-3 rounded transition-all hover:scale-105"
             style={{ background: 'var(--surface-variant)' }}
           >
             <PieChart size={20} style={{ color: 'var(--primary)' }} />
@@ -149,7 +149,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
               {t('admin.winner')}
             </h2>
             <div
-              className="relative rounded-2xl p-6 sm:p-8 winner-glow"
+              className="relative rounded p-6 sm:p-8 winner-glow"
               style={{ background: 'var(--surface-container)' }}
             >
               {/* Party label */}
@@ -162,7 +162,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
 
               <div className="flex items-center gap-5">
                 <div
-                  className="w-20 h-20 sm:w-24 sm:h-24 rounded-xl flex items-center justify-center flex-shrink-0"
+                  className="w-20 h-20 sm:w-24 sm:h-24 rounded flex items-center justify-center flex-shrink-0"
                   style={{ background: `${getPartyInfo(winner).color}15` }}
                 >
                   <Image
@@ -195,7 +195,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
                 </div>
                 <button
                   onClick={() => handleTogglePartyAnalytics(winner.id)}
-                  className="p-2.5 rounded-xl transition-all hover:scale-105 self-start"
+                  className="p-2.5 rounded transition-all hover:scale-105 self-start"
                   style={{ background: 'var(--surface-variant)' }}
                 >
                   {expandedParty === winner.id ? (
@@ -250,7 +250,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
                   <motion.div
                     key={party.id}
                     variants={fadeInUp}
-                    className="rounded-2xl p-5"
+                    className="rounded p-5"
                     style={{ background: 'var(--surface-container)' }}
                   >
                     {/* Party label */}
@@ -265,7 +265,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
 
                     <div className="flex items-center gap-4">
                       <div
-                        className="w-14 h-14 rounded-xl flex items-center justify-center flex-shrink-0"
+                        className="w-14 h-14 rounded flex items-center justify-center flex-shrink-0"
                         style={{ background: `${info.color}10` }}
                       >
                         <Image
@@ -294,7 +294,7 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
                       </div>
                       <button
                         onClick={() => handleTogglePartyAnalytics(party.id)}
-                        className="p-2 rounded-xl transition-all hover:scale-105"
+                        className="p-2 rounded transition-all hover:scale-105"
                         style={{ background: 'var(--surface-variant)' }}
                       >
                         {expandedParty === party.id ? (
@@ -348,11 +348,11 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
           <motion.div variants={fadeInUp}>
             <Link
               href={isPublic ? '/admin/constituency-results' : '/admin/constituency-results'}
-              className="block rounded-2xl p-6 transition-all glow-hover"
+              className="block rounded p-6 transition-all "
               style={{ background: 'var(--surface-container)' }}
             >
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
+                className="w-12 h-12 rounded flex items-center justify-center mb-4"
                 style={{ background: 'rgba(170, 255, 220, 0.1)' }}
               >
                 <Map size={24} style={{ color: 'var(--primary)' }} />
@@ -369,11 +369,11 @@ export default function AdminDashboard({ isPublic = false }: AdminDashboardProps
           <motion.div variants={fadeInUp}>
             <Link
               href={isPublic ? '/admin/participants' : '/admin/participants'}
-              className="block rounded-2xl p-6 transition-all glow-hover"
+              className="block rounded p-6 transition-all "
               style={{ background: 'var(--surface-container)' }}
             >
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-4"
+                className="w-12 h-12 rounded flex items-center justify-center mb-4"
                 style={{ background: 'rgba(170, 255, 220, 0.1)' }}
               >
                 <Users size={24} style={{ color: 'var(--primary)' }} />

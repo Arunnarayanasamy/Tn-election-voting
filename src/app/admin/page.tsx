@@ -60,7 +60,7 @@ export default function AdminPage() {
           variants={fadeInUp}
         initial="hidden"
         animate="visible"
-        className="w-full max-w-sm rounded-2xl p-8 text-center"
+        className="w-full max-w-sm rounded p-8 text-center"
         style={{ background: 'var(--surface-container)' }}
       >
         <div
@@ -105,7 +105,7 @@ export default function AdminPage() {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.9 }}
                 onClick={() => (digit === '←' ? handleDelete() : handleDigitClick(digit))}
-                className="h-14 rounded-xl text-lg font-semibold transition-all"
+                className="h-14 rounded text-lg font-semibold transition-all"
                 style={{
                   background: 'var(--surface-variant)',
                   color: 'var(--on-surface)',
@@ -128,6 +128,7 @@ export default function AdminPage() {
           </motion.p>
         )}
       </motion.div>
+      </div>
     </div>
   );
 }

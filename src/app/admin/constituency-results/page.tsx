@@ -74,7 +74,7 @@ export default function ConstituencyResultsPage() {
         </motion.div>
 
         {seatShareData.length > 0 && (
-          <motion.div variants={fadeInUp} initial="hidden" animate="visible" className="rounded-2xl p-6 mb-8" style={{ background: 'var(--surface-container)' }}>
+          <motion.div variants={fadeInUp} initial="hidden" animate="visible" className="rounded p-6 mb-8" style={{ background: 'var(--surface-container)' }}>
             <h3 className="headline-md mb-4" style={{ color: 'var(--on-surface)' }}>{t('admin.seat_share')}</h3>
             <div className="flex flex-col sm:flex-row items-center gap-6">
               <ResponsiveContainer width="100%" height={220}>
@@ -107,7 +107,7 @@ export default function ConstituencyResultsPage() {
             const votes = constituencyVotes[constituency] || {};
             const totalC = Object.values(votes).reduce((a, b) => a + b, 0);
             return (
-              <motion.div key={constituency} variants={fadeInUp} className="rounded-xl p-4" style={{ background: 'var(--surface-container)' }}>
+              <motion.div key={constituency} variants={fadeInUp} className="rounded p-4" style={{ background: 'var(--surface-container)' }}>
                 <div className="flex items-center justify-between mb-3">
                   <h4 className="font-semibold text-sm" style={{ color: 'var(--on-surface)' }}>{constituency}</h4>
                   <span className="label-sm" style={{ color: 'var(--on-surface-variant)' }}>{totalC.toLocaleString()}</span>

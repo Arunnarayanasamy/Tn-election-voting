@@ -70,10 +70,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
         animate="visible"
         className="w-full max-w-lg mx-auto"
       >
-        <div
-          className="rounded-2xl p-6 sm:p-8"
-          style={{ background: 'var(--surface-container)' }}
-        >
+        <div className="surface-card p-6 sm:p-8">
           <div className="flex items-center gap-3 mb-2">
             <User size={20} style={{ color: 'var(--primary)' }} />
             <h2 className="headline-md" style={{ color: 'var(--on-surface)' }}>
@@ -142,7 +139,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
                     key={opt.value}
                     type="button"
                     onClick={() => setGender(opt.value)}
-                    className="flex-1 py-2.5 rounded-xl text-sm font-medium transition-all duration-300"
+                    className="flex-1 py-2.5 rounded text-sm font-medium transition-all duration-300"
                     style={{
                       background: gender === opt.value ? 'var(--primary)' : 'var(--surface-container-lowest)',
                       color: gender === opt.value ? 'var(--on-primary)' : 'var(--on-surface-variant)',
@@ -187,7 +184,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
                     initial={{ opacity: 0, y: -5 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: -5 }}
-                    className="absolute z-50 w-full mt-1 max-h-48 overflow-y-auto rounded-xl"
+                    className="absolute z-50 w-full mt-1 max-h-48 overflow-y-auto rounded"
                     style={{
                       background: 'var(--surface-container-high)',
                       boxShadow: '0 12px 32px -4px rgba(0,0,0,0.3)',
@@ -226,7 +223,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
               type="submit"
-              className="w-full py-3.5 rounded-xl font-semibold text-sm transition-all duration-300"
+              className="w-full py-3.5 rounded font-semibold text-sm transition-all duration-300"
               style={{
                 background: ageError ? 'var(--surface-variant)' : 'var(--primary)',
                 color: ageError ? 'var(--on-surface-variant)' : 'var(--on-primary)',
@@ -257,8 +254,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="w-full max-w-sm rounded-2xl p-6 text-center"
-              style={{ background: 'var(--surface-container-high)' }}
+              className="w-full max-w-sm surface-card p-6 text-center"
               onClick={(e) => e.stopPropagation()}
             >
               <div
@@ -273,7 +269,7 @@ export default function VoterRegistryForm({ onSubmit }: VoterRegistryFormProps) 
               <p className="body-md mb-5">{t('form.age.popup')}</p>
               <button
                 onClick={() => setShowIneligiblePopup(false)}
-                className="px-6 py-2.5 rounded-xl text-sm font-semibold"
+                className="px-6 py-2.5 rounded text-sm font-semibold"
                 style={{ background: 'var(--surface-variant)', color: 'var(--on-surface)' }}
               >
                 {language === 'ta' ? 'சரி' : 'OK'}

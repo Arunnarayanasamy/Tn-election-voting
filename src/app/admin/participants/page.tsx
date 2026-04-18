@@ -84,7 +84,7 @@ export default function ParticipantsPage() {
             <h1 className="headline-md" style={{ color: 'var(--on-surface)' }}>{t('admin.participants')}</h1>
             <p className="body-md">{t('participants.showing')} {fromItem}-{toItem} {t('participants.of')} {totalCount.toLocaleString()}</p>
           </div>
-          <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} onClick={handleExport} className="flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold" style={{ background: 'var(--primary)', color: 'var(--on-primary)' }}>
+          <motion.button whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} onClick={handleExport} className="flex items-center gap-2 px-4 py-2.5 rounded text-sm font-semibold" style={{ background: 'var(--primary)', color: 'var(--on-primary)' }}>
             <Download size={16} />
             {t('admin.download')}
           </motion.button>
@@ -93,14 +93,14 @@ export default function ParticipantsPage() {
         {/* Summary Cards */}
         {analytics && (
           <motion.div variants={staggerContainer} initial="hidden" animate="visible" className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-            <motion.div variants={fadeInUp} className="rounded-xl p-4" style={{ background: 'var(--surface-container)' }}>
+            <motion.div variants={fadeInUp} className="rounded p-4" style={{ background: 'var(--surface-container)' }}>
               <div className="flex items-center gap-2 mb-2">
                 <Users size={16} style={{ color: 'var(--primary)' }} />
                 <span className="label-sm" style={{ color: 'var(--on-surface-variant)' }}>{t('participants.total')}</span>
               </div>
               <p className="text-2xl font-bold" style={{ color: 'var(--primary)' }}>{totalCount.toLocaleString()}</p>
             </motion.div>
-            <motion.div variants={fadeInUp} className="rounded-xl p-4" style={{ background: 'var(--surface-container)' }}>
+            <motion.div variants={fadeInUp} className="rounded p-4" style={{ background: 'var(--surface-container)' }}>
               <div className="flex items-center gap-2 mb-2">
                 <Calendar size={16} style={{ color: 'var(--tertiary)' }} />
                 <span className="label-sm" style={{ color: 'var(--on-surface-variant)' }}>{t('admin.age_dist')}</span>
@@ -112,7 +112,7 @@ export default function ParticipantsPage() {
                 <p>{t('age.senior')}: {analytics.ageGroups.senior || 0}</p>
               </div>
             </motion.div>
-            <motion.div variants={fadeInUp} className="rounded-xl p-4" style={{ background: 'var(--surface-container)' }}>
+            <motion.div variants={fadeInUp} className="rounded p-4" style={{ background: 'var(--surface-container)' }}>
               <div className="flex items-center gap-2 mb-2">
                 <UserCheck size={16} style={{ color: 'var(--secondary)' }} />
                 <span className="label-sm" style={{ color: 'var(--on-surface-variant)' }}>{t('admin.gender_dist')}</span>
@@ -127,7 +127,7 @@ export default function ParticipantsPage() {
         )}
 
         {/* Table */}
-        <div className="rounded-2xl overflow-hidden" style={{ background: 'var(--surface-container)' }}>
+        <div className="rounded overflow-hidden" style={{ background: 'var(--surface-container)' }}>
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>

@@ -54,7 +54,7 @@ export default function PartyCard({
         initial="hidden"
         animate="visible"
         whileHover={disabled ? {} : { scale: 1.01 }}
-        className={`relative rounded-2xl p-5 sm:p-6 transition-all duration-500 glow-hover ${cardClass}`}
+        className={`relative surface-card p-5 sm:p-6 transition-all duration-500  ${cardClass}`}
         style={{
           border: isSelected ? `2px solid ${party.color}` : '2px solid transparent',
           boxShadow: isSelected ? `0 0 30px ${party.colorRGBA}` : 'none',
@@ -71,7 +71,7 @@ export default function PartyCard({
         <div className="flex items-start gap-4">
           {/* Party Symbol */}
           <div
-            className="w-16 h-16 sm:w-20 sm:h-20 rounded-xl flex items-center justify-center flex-shrink-0 overflow-hidden"
+            className="w-16 h-16 sm:w-20 sm:h-20 rounded flex items-center justify-center flex-shrink-0 overflow-hidden"
             style={{ background: `${party.color}10` }}
           >
             <Image
@@ -183,7 +183,7 @@ export default function PartyCard({
               initial="hidden"
               animate="visible"
               exit="exit"
-              className="w-full max-w-md rounded-2xl p-6 max-h-[80vh] overflow-y-auto"
+              className="w-full max-w-md rounded p-6 max-h-[80vh] overflow-y-auto"
               style={{ background: 'var(--surface-container-high)' }}
               onClick={(e) => e.stopPropagation()}
             >

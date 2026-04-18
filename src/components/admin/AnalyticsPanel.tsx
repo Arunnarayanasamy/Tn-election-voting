@@ -55,7 +55,7 @@ export default function AnalyticsPanel({
     >
       {/* Age Distribution - Donut Chart */}
       <div
-        className="rounded-xl p-4"
+        className="rounded p-4"
         style={{ background: compact ? 'var(--surface-variant)' : 'var(--surface-container)' }}
       >
         <h4 className="text-sm font-semibold mb-3" style={{ color: 'var(--on-surface)' }}>
@@ -107,7 +107,7 @@ export default function AnalyticsPanel({
 
       {/* Gender Distribution - Horizontal Bar */}
       <div
-        className="rounded-xl p-4"
+        className="rounded p-4"
         style={{ background: compact ? 'var(--surface-variant)' : 'var(--surface-container)' }}
       >
         <h4 className="text-sm font-semibold mb-3" style={{ color: 'var(--on-surface)' }}>
